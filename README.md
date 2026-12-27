@@ -113,4 +113,8 @@ Plik `wczesniejsze_warianty.blend` zawiera kształty W1–W9 i V1–V5. Są tylk
 
 ![Warianty V1–V5](rysunki_2d/06_warianty_3d.png)
 
+## Autor i prawa
+
+Autor: **anonimov94**. Wszelkie prawa zastrzeżone. Projekt nie ma otwartej licencji, więc na używanie, przerabianie i rozpowszechnianie potrzebna jest zgoda autora.
+
 Projekt prywatny, niezwiązany z BMW AG.
