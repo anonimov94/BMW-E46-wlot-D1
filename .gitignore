@@ -1,0 +1,9 @@
+generator/wynik/
+generator/dane/*
+!generator/dane/parametry.json
+!generator/dane/obrys.json
+!generator/dane/klosz.npz
+!generator/dane/poza.npz
+__pycache__/
+*.blend1
+rysunki_2d/skrypty/*.png
